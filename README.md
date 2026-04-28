@@ -16,9 +16,9 @@ because the App Store requires a publicly reachable privacy URL.
 
 ## Hosted at
 
-- **Privacy URL:** https://rensvanerk.github.io/klaverjas-public/
-- **Privacy section anchor:** https://rensvanerk.github.io/klaverjas-public/#privacy
-- **Issues:** https://github.com/Rensvanerk/klaverjas-public/issues — open one
+- **Privacy URL:** https://rensvanerk.github.io/Klaverjas-public/
+- **Privacy section anchor:** https://rensvanerk.github.io/Klaverjas-public/#privacy
+- **Issues:** https://github.com/Rensvanerk/Klaverjas-public/issues — open one
   here for any privacy or app-related question.
 
 ## License
