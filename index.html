@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Klaverjas — Privacy</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55; color: #1a1a1a; background: #f7f5ee;
+    padding: 64px 24px 80px;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8d9a6; background: #0c3d24; }
+    .card { background: #14643a; }
+    a { color: #d9b56a; }
+  }
+  .wrap { max-width: 640px; margin: 0 auto; }
+  h1 { font-family: "Fraunces", "Palatino Linotype", Palatino, serif; font-size: 56px; letter-spacing: -1.5px; margin: 0 0 6px; }
+  .tag { color: #8a6318; font-style: italic; margin: 0 0 32px; }
+  @media (prefers-color-scheme: dark) { .tag { color: #d9b56a; } }
+  nav { display: flex; gap: 18px; margin: 24px 0 36px; flex-wrap: wrap; }
+  nav a { font-weight: 600; }
+  .suits { font-size: 28px; letter-spacing: 14px; opacity: 0.7; margin-top: 32px; }
+  .heart { color: #d42a2a; }
+  .card { background: #fff; border-radius: 16px; padding: 28px; margin: 24px 0; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+  h2 { font-family: "Fraunces", serif; font-size: 22px; margin: 28px 0 8px; letter-spacing: -0.3px; }
+  h2:first-child { margin-top: 0; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  code { background: rgba(0,0,0,0.06); padding: 1px 5px; border-radius: 4px; font-size: 0.92em; }
+  @media (prefers-color-scheme: dark) { code { background: rgba(255,255,255,0.08); } }
+  footer { margin-top: 60px; font-size: 13px; opacity: 0.65; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Klaverjas</h1>
+  <p class="tag">— het ware jassen —</p>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#privacy">Privacy</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="card" id="about">
+    <h2>About the app</h2>
+    <p>
+      Klaverjas is a quiet, beautifully designed solo version of the Dutch
+      trick-taking card game. Sixteen rounds, three computer opponents,
+      three AI levels, Amsterdams or Rotterdams rules.
+    </p>
+    <p>
+      No accounts. No advertisements. No analytics. Whatever you do in
+      the app stays on your device (and, if you have iCloud enabled, in
+      your own iCloud account).
+    </p>
+    <p class="suits"><span>♠</span><span class="heart">♥</span><span class="heart">♦</span><span>♣</span></p>
+  </section>
+
+  <section class="card" id="privacy">
+    <h2>Privacy policy</h2>
+    <p><em>Last updated: 28 April 2026</em></p>
+
+    <h2>Short version</h2>
+    <p>
+      The app does not collect, transmit, or share any personal information.
+      Everything you do in the app stays on your device.
+    </p>
+
+    <h2>What is stored on your device</h2>
+    <p>The following is saved locally in iOS local-storage for the app:</p>
+    <ul>
+      <li>The name you entered during onboarding (used only to label your seat at the table).</li>
+      <li>Your in-game preferences: language, table colour, card style, hand layout, AI difficulty, game-rules variant, haptic feedback on/off.</li>
+      <li>Your game progress: the active save game, statistics (games played, win rate, average score, favourite trump suit, top 5 scores), and your position in the optional Klaverjas Academy lessons.</li>
+    </ul>
+    <p>
+      This data never leaves your device. The app contains no analytics
+      SDKs, no advertising SDKs, and no crash-reporting services. It does
+      not have a user account system, login, or any backend server.
+    </p>
+    <p>
+      You can erase all of this data at any time by deleting the app, or by
+      using the &ldquo;Reset&rdquo; option in <em>Settings &rarr; Statistics</em>.
+    </p>
+
+    <h2>iCloud sync</h2>
+    <p>
+      If you are signed into iCloud on your device, the items listed above
+      (your name, preferences, game progress, statistics, and Academy
+      progress) are synchronized via Apple&rsquo;s standard
+      <a href="https://developer.apple.com/documentation/foundation/nsubiquitouskeyvaluestore">iCloud Key-Value Storage</a>
+      mechanism. This is what allows your saved game to follow you when
+      you switch to a new iPhone or reinstall the app.
+    </p>
+    <p>
+      This data lives in your own iCloud account. It is <strong>not</strong>
+      sent to us, and we do not have any way to read, see, or download it.
+      If you sign out of iCloud, or disable iCloud for this app under
+      <em>Settings &rarr; Apple ID &rarr; iCloud &rarr; Apps Using iCloud</em>,
+      the synchronization stops and the app falls back to local-only
+      storage.
+    </p>
+
+    <h2>Network usage</h2>
+    <p>
+      The app does not contact any server we operate. We have no backend.
+      All code, fonts, and assets are bundled into the app at build time.
+    </p>
+    <p>
+      The only network traffic the app initiates indirectly is through
+      Apple&rsquo;s own iCloud framework (iCloud Key-Value Storage, see
+      above), which talks to your own iCloud account. We have no
+      visibility into that traffic and no control over it; it is governed
+      by Apple&rsquo;s own
+      <a href="https://www.apple.com/legal/privacy/">iCloud privacy policy</a>.
+    </p>
+
+    <h2>Tracking and identifiers</h2>
+    <p>The app does not use:</p>
+    <ul>
+      <li>The Identifier for Advertisers (IDFA)</li>
+      <li>Any advertising or attribution SDK</li>
+      <li>Any cross-app or cross-device tracking</li>
+      <li>Any analytics, telemetry, or crash-reporting service</li>
+      <li>Any user accounts or login</li>
+    </ul>
+    <p>
+      We have no way to identify or contact individual users, and we
+      collect no information about how you use the app.
+    </p>
+
+    <h2>Information shared with third parties</h2>
+    <p>
+      None. No data is shared with anyone &mdash; including us. The App
+      Store itself collects standard information when you download an app,
+      which is governed by Apple&rsquo;s own privacy policy.
+    </p>
+
+    <h2>Children</h2>
+    <p>
+      The app is suitable for all ages and is rated 4+ on the App Store.
+      It does not request any personal information from any user,
+      regardless of age.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      If this policy is ever updated, the new version will be published at
+      the same URL with a new &ldquo;Last updated&rdquo; date.
+    </p>
+  </section>
+
+  <section class="card" id="contact">
+    <h2>Contact</h2>
+    <p>
+      Questions, feedback, or privacy concerns: open an issue on the
+      <a href="https://github.com/Rensvanerk/klaverjas-public/issues">public privacy / docs repository</a>.
+    </p>
+    <p>
+      <em>The app&rsquo;s source code lives in a private repository; the
+      link above is the public page where privacy questions are tracked.</em>
+    </p>
+  </section>
+
+  <footer>
+    &copy; 2026 Rens van Erk &middot; Klaverjas iOS &middot; Privacy hosted at
+    <a href="https://rensvanerk.github.io/klaverjas-public/">rensvanerk.github.io/klaverjas-public/</a>
+  </footer>
+</div>
+</body>
+</html>
